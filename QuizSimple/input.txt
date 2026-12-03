@@ -14,3 +14,8 @@ H1 Super Test
 
 ? What is the capital of France? t
 _ Paris
+
+? Кто такой тененевой монарх c
+- Гога +
+- Девочка пони +
+- Кирилл e
